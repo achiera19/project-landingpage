@@ -1,0 +1,135 @@
+.navbar{
+	position: fixed;
+	top: 0;
+	width: 100%;
+	height: 60px;
+	background: #EBC2B9;
+	color: white;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 25px;
+	box-sizing: border-box;
+	z-index: 1000;
+}
+
+.nav-links{
+	list-style: none;
+	display: flex;
+	gap: 25px;
+}
+
+.nav-links li a{
+	color: #F4E3B2;
+	text-decoration: none;
+	font-size: 16;
+	transition: 0.3s;
+	background-color: #947268;
+	padding: 10px 20px;
+	border-radius: 20px;
+}
+
+.nav-links li a:hover{
+	background-color: #EBC2B9;
+	padding: 10px 20px;
+	border-radius: 20px
+	color: #DB7093;
+	font-weight: bold;
+}
+
+.content{
+	padding: 10px 20px;
+	height: 90%;
+	padding-top: 150px;
+	color: #FFF0F5;
+	background: linear-gradient(135deg, #A47149, #FDE2E4);
+	backgorund-color: #FDF5E6;
+	text-align: left
+
+}
+
+.content ul a:hover{
+	backgorund-color: pink;
+	padding: 10px 20px;
+	border-radius: 20px;
+	color: #FFF8DE;
+	font-weight: bold;
+}
+
+.content-img{
+	display: flex;
+	align-items: center;
+	gap: 50px;
+	max-width: 900px;
+	padding: 40px;
+	flex-direction: row;
+	
+}
+
+.content-img img{
+	width: 200px;
+	height: 200px;
+	border-radius: 50%;
+	object-fit: cover;
+	border: 5px solid #fff0f5;
+	box-shadow: 0 10px 25px rgba(0,0,0,0.15)
+}
+
+.content-text{
+	max-width: 500px;	
+}
+
+.about{
+	backgorund-color: #FBEFEF;
+	color: black;
+	padding: 20px;
+	border-radius: 30px;
+	max-width: 400px;
+	max-height: 400px;
+	margin: 30px auto;
+	align-items: center;
+	background: linear-gradient(135deg, #fff7f4, #ffecec);
+	box-shadow: 0 20px 40px rgba(0,0,0,0.08);	
+}
+
+.about strong{
+	color: #500711;
+}
+
+.about-img{
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	padding-top: 30px;
+	padding-left: 200px;
+}
+
+.about-img img{
+	width: 350px;
+	margin-right: -350px;
+}
+
+
+.sertifikat {
+	   background-color: #8A6729;
+    	color: #FDF1F5;
+    	padding: 20px;
+    	border-radius: 30px;
+    	max-width: 320px;
+		max-height: 400px;
+    	margin: 20px auto;
+		background: linear-gradient(135deg, #8A6729, #EBC8B3);
+		box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+} 
+
+.sertifikat a {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  background-color: #6F4D38;
+  color: #D5B893;
+  text-decoration: none;
+  font-weight: 500;
+}
+
